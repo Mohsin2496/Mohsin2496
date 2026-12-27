@@ -7,9 +7,15 @@ When a customer says their Wi-Fi is back, I still want to know whether the page 
 
 My background includes 8+ years in IT and telecom, resolving 40+ daily tickets at Reliance Jio and managing 110 customer associates. My recent work includes recording software workflows for AI training at Mercor, validating Salesforce records at Micro1.ai and evaluating model responses at Handshake AI.
 
-## Selected projects
+## Featured case study · [Support quality audit](https://github.com/Mohsin2496/support-quality-audit)
 
-Start with **LLM response evaluation** to see how I score a troubleshooting answer. Then try **Reviewer calibration** to see what happens when two reviewers disagree about the same fix.
+**4 of 11** closed tickets with timely first replies still needed review in a synthetic help desk audit. One customer could print after a restart, then the same fault returned. Another ticket closed after a permissions change without an access check.
+
+I used SQL to separate reply deadlines from verified fixes, Python to validate records and an offline dashboard to inspect each decision.
+
+[Review the SQL](https://github.com/Mohsin2496/support-quality-audit/blob/main/audit.sql) · [Explore the sample data](https://github.com/Mohsin2496/support-quality-audit/blob/main/tickets.csv) · [See the tests](https://github.com/Mohsin2496/support-quality-audit/blob/main/test_audit.py)
+
+## More projects
 
 | Project | What you can try |
 | --- | --- |
@@ -25,7 +31,7 @@ Each project includes synthetic examples, a Python script, expected output and t
 ## Tools and background
 
 - **Quality review** · Evaluation rubrics, factual accuracy, privacy checks and error analysis
-- **Tools** · Salesforce, Google Sheets, Excel, Qualtrics and Python
+- **Tools** · Salesforce, Google Sheets, Excel, Qualtrics, Python and SQLite
 - **Education** · B.Tech in Electronics & Communication
 - **Certifications** · CCNA, CCNP and CompTIA Network+
 - **Languages** · English, Hindi, Urdu and Kashmiri
