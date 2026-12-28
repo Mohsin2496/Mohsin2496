@@ -1,11 +1,34 @@
-# Hi, I’m Mohsin Hassan
+# Mohsin Hassan
 
-**AI evaluation · Salesforce data quality · Technical support**  
-Jammu & Kashmir, India · [Professional portfolio](https://mohsin-hassan.moha1547.chatgpt.site)
+**Desktop & Outlook support · Digital repair · Network engineering · AirFiber sales and service**  
+Jammu & Kashmir, India · [LinkedIn](https://www.linkedin.com/in/mohsinhassan143/) · [Portfolio](https://mohsin-hassan.moha1547.chatgpt.site)
 
-When a customer says their Wi-Fi is back, I still want to know whether the page that failed now loads. I bring that same habit to AI evaluation. I look for evidence that the answer actually solves the problem.
+I have 8+ years in IT support and telecom operations, from troubleshooting a single Outlook mailbox to managing 110 customer associates. My test for a successful repair is simple. Can the customer complete the task that originally failed?
 
-My background includes 8+ years in IT and telecom, resolving 40+ daily tickets at Reliance Jio and managing 110 customer associates. My recent work includes recording software workflows for AI training at Mercor, validating Salesforce records at Micro1.ai and evaluating model responses at Handshake AI.
+## Three troubleshooting projects
+
+These independent Python exercises use synthetic cases. Each file runs on its own with Python 3 and includes tests. No customer records or employer systems are used.
+
+| Project | What the exercise demonstrates |
+| --- | --- |
+| [Windows and Outlook support](https://github.com/Mohsin2496/Mohsin2496/blob/main/desktop_support.py) | Compare webmail with desktop sync to narrow down the fault, then verify sending and receiving. |
+| [Digital repair and SIM diagnostics](https://github.com/Mohsin2496/Mohsin2496/blob/main/digital_repair.py) | Use a known working phone and SIM to separate handset, line and network issues. |
+| [AirFiber installation and maintenance](https://github.com/Mohsin2496/Mohsin2496/blob/main/airfiber_service.py) | Follow a customer order through installation, radio link checks, activation, Wi-Fi troubleshooting and handover. |
+
+## IT and telecom experience
+
+**Reliance Jio · AirFiber sales, installation and maintenance · Mar 2024 – Oct 2026**  
+I supported AirFiber sales and helped customers get connected. I installed and activated equipment, maintained service records and diagnosed radio, Wi-Fi and provisioning faults. For wired JioFiber connections, I checked optical signal levels and isolated physical link issues from DHCP, PPPoE and VLAN problems. I retested service after repairs.
+
+**Reliance Jio · Device Engineer, digital repair and service · Jul 2018 – Dec 2023**  
+I resolved 40+ support tickets a day involving phones, SIMs and network services. I guided customers through fixes and escalated complex faults with diagnostic notes. I also recruited, onboarded, trained and managed 110 Jio Customer Associates and tracked daily performance.
+
+**Desktop Support Engineer · Sep 2016 – Feb 2018 · 1 year 6 months**  
+I troubleshot Windows, Outlook profiles and sync, hardware, software and connectivity issues. I installed and maintained systems, assisted users remotely and received two top-performer recognitions.
+
+## CRM, AI evaluation and technical QA
+
+I bring 4.5 years of CRM experience. At micro1, I validate Salesforce records, trace missing or conflicting IDs and check exports for private data. For Handshake AI, I evaluated model answers for accuracy, safety and instruction following. At Mercor, I recorded 15+ minute Google Sheets workflows for AI training and checked that reviewers could reproduce the results.
 
 ## Featured case study · [Support quality audit](https://github.com/Mohsin2496/support-quality-audit)
 
@@ -36,4 +59,4 @@ Each project includes synthetic examples, a Python script, expected output and t
 - **Certifications** · CCNA, CCNP and CompTIA Network+
 - **Languages** · English, Hindi, Urdu and Kashmiri
 
-I’m open to remote opportunities in AI evaluation, CRM data quality and technical QA. [Get in touch](https://mohsin-hassan.moha1547.chatgpt.site/#contact)
+I’m open to fully remote roles in desktop and network support, telecom, customer support operations, AI evaluation, CRM data quality and technical QA. [Get in touch](https://mohsin-hassan.moha1547.chatgpt.site/#contact)
