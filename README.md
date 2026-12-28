@@ -5,15 +5,19 @@ Jammu & Kashmir, India · [LinkedIn](https://www.linkedin.com/in/mohsinhassan143
 
 I have 8+ years in IT support and telecom operations, from troubleshooting a single Outlook mailbox to managing 110 customer associates. My test for a successful repair is simple. Can the customer complete the task that originally failed?
 
-## Three troubleshooting projects
+## IT support and telecom projects
 
-These independent Python exercises use synthetic cases. Each file runs on its own with Python 3 and includes tests. No customer records or employer systems are used.
+Independent Python exercises with synthetic examples and built-in checks. Each repository includes a worked example and instructions.
 
-| Project | What the exercise demonstrates |
+| Project | What it demonstrates |
 | --- | --- |
-| [Windows and Outlook support](https://github.com/Mohsin2496/Mohsin2496/blob/main/desktop_support.py) | Compare webmail with desktop sync to narrow down the fault, then verify sending and receiving. |
-| [Digital repair and SIM diagnostics](https://github.com/Mohsin2496/Mohsin2496/blob/main/digital_repair.py) | Use a known working phone and SIM to separate handset, line and network issues. |
-| [AirFiber installation and maintenance](https://github.com/Mohsin2496/Mohsin2496/blob/main/airfiber_service.py) | Follow a customer order through installation, radio link checks, activation, Wi-Fi troubleshooting and handover. |
+| [Desktop support and Outlook diagnostics](https://github.com/Mohsin2496/desktop-support-outlook) | Compare Windows connectivity, webmail and Outlook sync before testing mail delivery. |
+| [Digital repair and device diagnostics](https://github.com/Mohsin2496/digital-repair-diagnostics) | Separate phone, SIM and network faults with two controlled tests. |
+| [AirFiber sales, installation and maintenance](https://github.com/Mohsin2496/airfiber-installation-service) | Trace a broadband order from plan confirmation through radio checks, activation and customer handover. |
+| [Server room maintenance and IT equipment](https://github.com/Mohsin2496/server-room-maintenance) | Prioritize inspection exceptions across server rooms, cameras, sensors, sirens and office equipment. |
+| [Network monitoring dashboard](https://github.com/Mohsin2496/network-monitoring-dashboard) | Compare packet loss, latency and missing samples across broadband links. |
+| [CRM and customer support dashboard](https://github.com/Mohsin2496/crm-support-dashboard) | Reconcile support tickets with service records and flag duplicates, missing IDs and unverified closures. |
+| [Customer associate performance analytics](https://github.com/Mohsin2496/associate-performance-analytics) | Track recruitment, onboarding, training and verified resolutions by team. |
 
 ## IT and telecom experience
 
