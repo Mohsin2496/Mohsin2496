@@ -21,7 +21,9 @@ These independent Python exercises use synthetic cases. Each file runs on its ow
 I supported AirFiber sales and helped customers get connected. I installed and activated equipment, maintained service records and diagnosed radio, Wi-Fi and provisioning faults. For wired JioFiber connections, I checked optical signal levels and isolated physical link issues from DHCP, PPPoE and VLAN problems. I retested service after repairs.
 
 **Reliance Jio · Device Engineer, digital repair and service · Jul 2018 – Dec 2023**  
-I resolved 40+ support tickets a day involving phones, SIMs and network services. I guided customers through fixes and escalated complex faults with diagnostic notes. I also recruited, onboarded, trained and managed 110 Jio Customer Associates and tracked daily performance.
+- **Server room maintenance and IT support.** I maintained the server room, supported Jio laptops and desktops and handled occasional printer issues. I also serviced Jio cameras, sensors and sirens.
+- **Device repair and customer service.** I serviced JioPhones, Jio smartphones and routers. I resolved 40+ tickets a day across devices, SIMs and network services, guided customers through fixes and escalated complex faults with diagnostic notes. I used CRM and Jio POSS extensively in daily service operations.
+- **Team leadership.** I recruited, onboarded, trained and managed 110 Jio Customer Associates and monitored individual performance daily.
 
 **Desktop Support Engineer · Sep 2016 – Feb 2018 · 1 year 6 months**  
 I troubleshot Windows, Outlook profiles and sync, hardware, software and connectivity issues. I installed and maintained systems, assisted users remotely and received two top-performer recognitions.
